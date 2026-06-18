@@ -10,10 +10,12 @@ A diferencia de otras guías, este documento describe el camino óptimo y direct
 
 Al finalizar esta guía, tendrás un servidor con las siguientes características a coste cero (€0.00/mes):
 
+Desde el 15 de junio de 2026, Oracle cambia sus condiciones de forma silenciosa el plan gratuito pasa de 4 nucleos 24 gigas a 2 nucleos 12 gigas.
+
 | Recurso | Capacidad Asignada | Límite Máximo Gratuito de OCI |
 | :--- | :--- | :--- |
-| **☕ Procesador (CPU)** | 4 Cores (Ampere Altra ARM) | 4 Cores mensuales (3.000 horas/mes) |
-| **🧠 Memoria RAM** | 24 GB de RAM | 24 GB mensuales (18.000 GB-horas/mes) |
+| **☕ Procesador (CPU)** | 2 Cores (Ampere Altra ARM) | 2 Cores mensuales (3.000 horas/mes) |
+| **🧠 Memoria RAM** | 12 GB de RAM | 12 GB mensuales (18.000 GB-horas/mes) |
 | **💾 Almacenamiento** | 200 GB (Disco de Arranque SSD) | 200 GB de almacenamiento total |
 | **💿 Sistema Operativo** | Ubuntu 24.04 LTS (aarch64) | N/A |
 | **🌐 IP Pública** | 1 IP Efímera Activa | 1 IP Efímera Activa |
@@ -56,7 +58,7 @@ Si intentas crear el servidor potente con una cuenta gratuita básica, recibirá
 4. **Espera de aprobación:** Recibirás un correo electrónico confirmando que tu solicitud de upgrade está en proceso. El cambio de categoría puede tardar desde unas horas hasta 2 días hábiles en completarse. **No intentes crear la máquina potente hasta que no recibas el correo de confirmación de que ya eres cliente Pay-As-You-Go.**
 
 > [!NOTE]
-> **Nota de coste:** El modelo Pay-As-You-Go solo te cobrará si creas recursos que superen los límites gratuitos de la cuenta. Mientras mantengas la máquina con 4 CPUs, 24 GB de RAM y 200 GB de disco, tu factura mensual seguirá siendo de **0,00 €**.
+> **Nota de coste:** El modelo Pay-As-You-Go solo te cobrará si creas recursos que superen los límites gratuitos de la cuenta. Mientras mantengas la máquina con 2 CPUs, 12 GB de RAM y 200 GB de disco, tu factura mensual seguirá siendo de **0,00 €**.
 > Además, este nivel de cuenta Pay-As-You-Go evita que Oracle borre tu máquina por "inactividad" si no detecta uso de CPU continuo durante 7 días.
 
 ---
@@ -82,8 +84,8 @@ Una vez que tu cuenta haya pasado oficialmente al plan Pay-As-You-Go, dirígete 
 * Selecciona la arquitectura **Ampere (Arm-based processor)**.
 * Marca la opción **VM.Standard.A1.Flex** (Apto para siempre gratis / *Always Free-eligible*).
 * Configura los deslizadores en:
-  * **OCPUs:** 4
-  * **Memory (GB):** 24
+  * **OCPUs:** 2
+  * **Memory (GB):** 12
 
 ### 5. Configuración de Red (Networking)
 * Deja seleccionada la opción **Create new virtual cloud network** (Crear nueva red virtual de nube) y **Create new public subnet** (Crear nueva subred pública). Esto creará los recursos de red automáticamente.
